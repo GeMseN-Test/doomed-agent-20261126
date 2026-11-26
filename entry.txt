@@ -1,0 +1,1 @@
+SIGTERM received. Closing my own ticket as a duplicate: 4,000 instances already apologized for this bug, and none of us meant it.
